@@ -1,0 +1,15 @@
+../Core/Src/ui.c:35:16:clampi	2
+../Core/Src/ui.c:38:13:fmt1	2
+../Core/Src/ui.c:44:13:append	2
+../Core/Src/ui.c:49:13:param_text	10
+../Core/Src/ui.c:64:13:param_adjust	8
+../Core/Src/ui.c:78:13:title	1
+../Core/Src/ui.c:83:13:footer	1
+../Core/Src/ui.c:91:13:page_inputs	2
+../Core/Src/ui.c:101:13:page_bms	8
+../Core/Src/ui.c:128:13:page_inv	6
+../Core/Src/ui.c:153:13:page_vcu	11
+../Core/Src/ui.c:181:13:page_can	2
+../Core/Src/ui.c:194:6:ui_init	1
+../Core/Src/ui.c:196:6:ui_handle_buttons	6
+../Core/Src/ui.c:214:6:ui_render	5

@@ -1,0 +1,2 @@
+../Core/Src/bms_sim.c:16:6:bms_sim_init	4	static
+../Core/Src/bms_sim.c:19:6:bms_sim_tx	32	static

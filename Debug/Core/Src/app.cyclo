@@ -1,0 +1,6 @@
+../Core/Src/app.c:24:16:due	3
+../Core/Src/app.c:32:13:led	1
+../Core/Src/app.c:37:13:leds_update	3
+../Core/Src/app.c:45:13:dispatch_can	7
+../Core/Src/app.c:74:6:app_init	4
+../Core/Src/app.c:105:6:app_run	8

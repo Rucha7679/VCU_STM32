@@ -1,0 +1,8 @@
+../Core/Src/can_db.c:10:13:put_u16	16	static
+../Core/Src/can_db.c:11:17:get_u16	16	static
+../Core/Src/can_db.c:13:6:bms_encode	16	static
+../Core/Src/can_db.c:23:6:bms_decode	16	static
+../Core/Src/can_db.c:33:6:vcu_cmd_encode	16	static
+../Core/Src/can_db.c:44:6:vcu_cmd_decode	16	static
+../Core/Src/can_db.c:55:6:inv_encode	16	static
+../Core/Src/can_db.c:65:6:inv_decode	16	static

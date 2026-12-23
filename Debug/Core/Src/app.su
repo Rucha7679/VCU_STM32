@@ -1,0 +1,6 @@
+../Core/Src/app.c:24:16:due	24	static
+../Core/Src/app.c:32:13:led	16	static
+../Core/Src/app.c:37:13:leds_update	8	static
+../Core/Src/app.c:45:13:dispatch_can	48	static
+../Core/Src/app.c:74:6:app_init	16	static
+../Core/Src/app.c:105:6:app_run	16	static

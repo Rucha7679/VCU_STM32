@@ -1,0 +1,4 @@
+../Core/Src/inverter_sim.c:22:6:inverter_sim_init	1
+../Core/Src/inverter_sim.c:27:6:inverter_sim_on_vcu_cmd	1
+../Core/Src/inverter_sim.c:36:6:inverter_sim_step	16
+../Core/Src/inverter_sim.c:67:6:inverter_sim_tx	3

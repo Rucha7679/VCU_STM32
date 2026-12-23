@@ -1,0 +1,3 @@
+../Core/Src/buttons.c:29:6:buttons_init	2
+../Core/Src/buttons.c:40:6:buttons_poll	12
+../Core/Src/buttons.c:76:9:buttons_take	1
